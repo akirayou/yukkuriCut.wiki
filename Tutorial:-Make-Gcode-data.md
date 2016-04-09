@@ -9,6 +9,6 @@ https://inkscape.org/
 http://www.cnc-club.ru/forum/viewtopic.php?t=35#p140
 
 #Make gcode with Inkscape 
-![画像の説明](tutorialImg/p1.jpg)
-
+![](tutorialImg/q1.jpg)
+![](tutorialImg/q2.jpg)
 #Edit header and footer of gcode
