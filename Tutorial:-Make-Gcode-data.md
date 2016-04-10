@@ -1,5 +1,6 @@
 #about
 This tutorial is a example of making gcode file for YukkuriCut.
+![tutorial goal](tutorialImg/result.jpg)
 
 
 #Installs
