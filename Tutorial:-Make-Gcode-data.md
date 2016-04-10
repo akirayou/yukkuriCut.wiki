@@ -1,5 +1,7 @@
 #about
 This tutorial is a example of making gcode file for YukkuriCut.
+
+flowing is the goal of this tutorial
 ![tutorial goal](tutorialImg/result.jpg)
 
 
