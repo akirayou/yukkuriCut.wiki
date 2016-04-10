@@ -5,12 +5,12 @@ A Cheapes CNC Acrylic board cutter.
 YukkuriCut cuts acrylic(plexi grass) board with Φ0.2mm nichrome wire.It can cut small details.
  ![body](img/small.jpg)
 Above sample is T=5mm.You can cut T=10mm also.
- ![body](img/10mm.jpg)
+ ![body](wiki/img/10mm.jpg)
 
 And you can make it your self About 1,5000JPY(=150USD).The cost depends on precision of XY table.
 My table is very cheap one ,So it have about 0.2mm backlash.(Left side of Base and Right side of Base have different height)
- ![body](img/backlash.jpg)
+ ![body](wiki/img/backlash.jpg)
 
 Anyway building cheap machine is Fun!Enjoy!
- ![body](img/yukkuri.jpg)
+ ![body](wiki/img/yukkuri.jpg)
 
