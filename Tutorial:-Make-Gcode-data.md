@@ -106,3 +106,12 @@ G92 X0 Y32   set current position as (0,32)
 ```
 generated gcode's start position is (0,30.3) .But I set current position to (0,32).It means cutting into 1.7mm (=32-30.3) at start time. 
 
+
+#Let's cut
+now you have the gcode!
+Any gcode sender can send the gcode (may be).
+
+if you have python on Mac.you can use my simple tool (putg.py).
+```bash
+python putg.py /usr/cu.usb[some your device]  < youregcode.ngc
+```
