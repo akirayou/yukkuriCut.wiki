@@ -1,6 +1,6 @@
 # YukkuriCut
 A Cheapes CNC Acrylic board cutter.
-![body](img/body.jpg)
+![body](wiki/img/body.jpg)
 
 YukkuriCut cuts acrylic(plexi grass) board with Φ0.2mm nichrome wire.It can cut small details.
  ![body](img/small.jpg)
