@@ -11,7 +11,7 @@ G92 [X(mm)] [Y(mm)]; - change logical position
 M18; - disable motors
 M100; - this help message
 M114; - report position and feedrate
-M104 S(heater A); - set heaater current (A)
+M104 S[heater current(A)]; - set heaater current (A)
 ```
 All commands must end with a newline.
 
