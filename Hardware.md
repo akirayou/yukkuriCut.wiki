@@ -1,3 +1,25 @@
+#Machine part
+yukkuri Cut have 2axis feeders(XY-table) and heater.
+![body](hardwareImg/body.jpg)
+##feeders
+X-feeder and Y-feeder is very same.just stacked.
+![feeder](hardwareImg/feeder.jpg)
+stepping motor , M5 long screw and liner slider is main parts.
+* Stepping motor
+![motor](hardwareImg/motor.jpg)
+Simpliy just mounted, I made motor and M5 screw coupler from from M5 long nut.It's cheap way, not good for precision,but works anyway.
+* Liner slider
+I use liner sliders for drawer. It's cheap way.(Of cause not good for precision)
+![linersider](hardwareImg/linerslider.jpg)
+
+## heater
+* heater arm
+heater arm have position adjuster arm(small arm).It's important to keep vertical correctly.
+![linersider](hardwareImg/heaterarm.jpg)
+
+* heater hook
+This hook made with brass wire.It's useful.you can hook wire quickly. 
+![linersider](hardwareImg/heaterarm.jpg)
 
 
 #Electric circuit
