@@ -1,5 +1,5 @@
 #Machine part
-yukkuri Cut have 2axis feeders(XY-table) and heater.
+yukkuri Cut have 2axis feeders(XY-table) , heater Cooling Fan.
 ![body](hardwareImg/body.jpg)
 ##feeders
 X-feeder and Y-feeder is very same.just stacked.
@@ -21,6 +21,9 @@ heater arm have position adjuster arm(small arm).It's important to keep vertical
 This hook made with brass wire.It's useful.you can hook wire quickly. 
 ![linersider](hardwareImg/heaterarm.jpg)
 
+##Cooling fan
+Cooling fan is important part.Any powerful cooling fan is OK.Acrylic consume much heat,but air consume very little heat.Because of this difference hot wire of air part 's temperature grows very high,and melt down.
+Cooling fan reduce this difference.
 
 #Electric circuit
 YukkuriCut's Electric uses Arduino (32u4 CPU).I use arduino davinchi, arduino Leonard have good compatibility.

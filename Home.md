@@ -1,5 +1,8 @@
 # YukkuriCut
-A Cheapes CNC Acrylic board cutter.
+A Cheapes CNC Acrylic board cutter with hot wire.  
+Yukkuri means slow but also means the girl "ゆっくり霊夢"。It is famous in [Nico-TECH (Yet another Maker movement)](http://wiki.nicotech.jp).  
+Please see [this video site](http://www.nicovideo.jp/ranking/fav/daily/tech) for more works of Nico-TECH party.
+
 ![body](wiki/img/body.jpg)
 [video on nicovideo](http://nicoviewer.net/sm28600741)
 
