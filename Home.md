@@ -12,13 +12,13 @@ YukkuriCut cuts acrylic(plexi grass) board with Φ0.2mm nichrome wire.It's cheap
 
 
 It can cut small details.
- ![detil](img/small.jpg)
+ ![detil image](wiki/img/small.jpg)
 Above sample is T=5mm.You can cut T=10mm also.
- ![10mm](wiki/img/10mm.jpg)
+ ![10mm image](wiki/img/10mm.jpg)
 
 And you can make it your self About 1,5000JPY(=150USD).The cost depends on precision of XY table.
 My table is very cheap one ,So it have about some backlash(Not perfect circle at Φ3mm ). But it's not problem for my use.
  ![example](wiki/tutorialImg/result.jpg)
 Anyway building cheap machine is Fun!Enjoy!
- ![body](wiki/img/yukkuri.jpg)
+ ![make it yourself with yukkuri.](wiki/img/yukkuri.jpg)
 
