@@ -8,7 +8,7 @@ Please see [this video site](http://www.nicovideo.jp/ranking/fav/daily/tech) to 
 
 
 YukkuriCut cuts acrylic(plexi grass) board with Φ0.2mm nichrome wire.It's cheap and safe way than laser cutter. 
-![body](wiki/img/wire.jpg)
+![wire image](wiki/img/wire.jpg)
 
 
 It can cut small details.
