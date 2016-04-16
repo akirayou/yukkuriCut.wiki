@@ -14,8 +14,7 @@ Above sample is T=5mm.You can cut T=10mm also.
 
 And you can make it your self About 1,5000JPY(=150USD).The cost depends on precision of XY table.
 My table is very cheap one ,So it have about some backlash(Not perfect circle at Φ3mm ). But it's not problem for my use.
- ![body](wiki/tutrialImg/resultjpg)
-
+ ![example](tutorialImg/result.jpg)
 Anyway building cheap machine is Fun!Enjoy!
  ![body](wiki/img/yukkuri.jpg)
 
