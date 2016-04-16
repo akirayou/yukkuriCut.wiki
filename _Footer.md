@@ -1,1 +1,1 @@
-Contact : @akira_you　　Ask in Japanese language is very welcome. you can ask in English also.
+Contact : @akira_you　　Ask in Japanese language is also welcome.
