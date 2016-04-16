@@ -1,13 +1,17 @@
 # YukkuriCut
 A Cheapes CNC Acrylic board cutter with hot wire.  
 Yukkuri means slow but also means the girl "ゆっくり霊夢"。It is famous in [Nico-TECH (Yet another Maker movement)](http://wiki.nicotech.jp).  
-Please see [this video site](http://www.nicovideo.jp/ranking/fav/daily/tech) for more works of Nico-TECH party.
+Please see [this video site](http://www.nicovideo.jp/ranking/fav/daily/tech) to know about Nico-TECH party.
 
 ![body](wiki/img/body.jpg)
 [video on nicovideo](http://nicoviewer.net/sm28600741)
 
 
-YukkuriCut cuts acrylic(plexi grass) board with Φ0.2mm nichrome wire.It can cut small details.
+YukkuriCut cuts acrylic(plexi grass) board with Φ0.2mm nichrome wire.It's cheap and safe way than laser cutter. 
+![body](wiki/img/wire.jpg)
+
+
+It can cut small details.
  ![detil](img/small.jpg)
 Above sample is T=5mm.You can cut T=10mm also.
  ![10mm](wiki/img/10mm.jpg)
