@@ -13,6 +13,8 @@ YukkuriCut cuts acrylic(plexi grass) board with Φ0.2mm nichrome wire.It's cheap
 
 It can cut small details.
  ![detil image](wiki/img/small.jpg)
+[![](http://img.youtube.com/vi/UBxfLn3P5Q0/0.jpg)](https://www.youtube.com/watch?v=UBxfLn3P5Q0)
+
 Above sample is T=5mm.You can cut T=10mm also (almost same speed as 5mm).
  ![10mm image](wiki/img/10mm.jpg)
 and T=40mm!(stacked 5mm board x8).But very slow 0.03mm/sec at 1.4A heater current. 
