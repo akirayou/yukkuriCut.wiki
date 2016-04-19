@@ -4,7 +4,7 @@ Yukkuri means slow but also means the girl "ゆっくり霊夢"。It is famous i
 Please see [this video site](http://www.nicovideo.jp/ranking/fav/daily/tech) to know about Nico-TECH party.
 
 ![body](wiki/img/body.jpg)
-[video on nicovideo](http://nicoviewer.net/sm28600741)/
+Demonstration Video is here.[video on nicovideo](http://nicoviewer.net/sm28600741)/
 [video on youtube](https://www.youtube.com/watch?v=T4I0Zr_Ads4)
 
 YukkuriCut cuts acrylic(plexi grass) board with Φ0.2mm nichrome wire.It's cheap and safe way than laser cutter. 
