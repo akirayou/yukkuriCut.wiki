@@ -44,5 +44,6 @@ PIN numbers were written in config.h.Please see the file.
 +5V ==> Nichrome wire (about 3cm) ==>current sensor  ==> (Drain)FET(Source) ==>GND
 4. current sensor output:just connect as manual says
 6. 4 Push switch  (Optional As XY-table move controller): Input pin ==>Push SW ==>GND
- 
+
+
 ![Example connection](hardwareImg/connection.png)
