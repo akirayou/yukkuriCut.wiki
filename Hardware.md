@@ -34,6 +34,8 @@ YukkuriCut's Electric uses Arduino (32u4 CPU).I use arduino davinchi, arduino Le
 4. Stepping motor(5V) http://akizukidenshi.com/catalog/g/gP-07600/
 5. Heater driver FET  http://akizukidenshi.com/catalog/g/gI-08423/
 6. 5V power supply (I recommend to use ATX power supply unit ) 
+
+
 ##connect parts to arduino
 PIN numbers were written in config.h.Please see the file.
 1. Motor drive : just connect as manual says(https://www.pololu.com/product/2134)
@@ -43,3 +45,4 @@ PIN numbers were written in config.h.Please see the file.
 4. current sensor output:just connect as manual says
 6. 4 Push switch  (Optional As XY-table move controller): Input pin ==>Push SW ==>GND
  
+![Example connection](hardwareImg/connection.png)
