@@ -37,7 +37,8 @@ YukkuriCut's Electric uses Arduino (32u4 CPU).I use arduino davinchi, arduino Le
 
 
 ##connect parts to arduino
-PIN numbers were written in config.h.Please see the file.
+PIN numbers for arduino are written in config.h.Please see the file.
+
 1. Motor drive : just connect as manual says(https://www.pololu.com/product/2134)
 2. Current sensor: just connect as manual says.(https://www.pololu.com/product/1186) you have to add 1uF filter capacitor.
 3. heater must connect as flowing
