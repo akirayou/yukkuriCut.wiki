@@ -36,8 +36,8 @@ YukkuriCut's Electric uses Arduino (32u4 CPU).I use arduino davinchi, arduino Le
 6. 5V power supply (I recommend to use ATX power supply unit ) 
 ##connect parts to arduino
 PIN numbers were written in config.h.Please see the file.
-1. Motor drive : just connect as manual says
-2. Current sensor: just connect as manual says. you have to add 1uF filter capacitor.
+1. Motor drive : just connect as manual says(https://www.pololu.com/product/2134)
+2. Current sensor: just connect as manual says.(https://www.pololu.com/product/1186) you have to add 1uF filter capacitor.
 3. heater must connect as flowing
 +5V ==> Nichrome wire (about 3cm) ==>current sensor  ==> (Drain)FET(Source) ==>GND
 4. current sensor output:just connect as manual says
