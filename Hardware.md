@@ -7,20 +7,28 @@ X-feeder and Y-feeder is very same.just stacked.
 ![feeder](https://lh3.googleusercontent.com/rwDzq6CRsuDoDr9fC7nRFXpfl-J5nfhTYJ9uOUhTUyWnw2u8iajrB0flnOzB7sinGCNSGe-T634=w2320-h1323-no)
 stepping motor , M5 long screw and liner slider is main parts.
 * Stepping motor
-![motor](hardwareImg/motor.jpg)
-Simpliy just mounted, I made motor and M5 screw coupler from from M5 long nut.It's cheap way, not good for precision,but works anyway.
+![motor](https://lh3.googleusercontent.com/JdiCr-NdioSr1t6YC3PpL8Og-R1s6OUqspXJTRDuP-CfbfOsRLihlZ_rwYvqwmINChJGW_tQ2L0=w1290-h1280-no)
+Simpliy just mounted, I use Φ6mm Vinyl tube as cupler .It's cheap way, not good for precision,but works anyway.
 * Liner slider
 I use liner sliders for drawer. It's cheap way.(Of cause not good for precision)
-![linersider](hardwareImg/linerslider.jpg)
+AP-1121C http://www.aiwametals.co.jp/syurui/mini.htm
+
+![linersider](https://lh3.googleusercontent.com/unCOxuiAiV8kn6ZV3swBtJqf8IdFZsYGRwZjXPl7uCCfnG3YwBikEIZR7mipwF_4jTN-izmntSg=w2246-h875-no)
+I add 3D printed spacer.This height is 43.5mm It's good for 42mm stepping motor.
 
 ## heater
 * heater arm
 heater arm have position adjuster arm(small arm).It's important to keep vertical correctly.
-![linersider](hardwareImg/heaterarm.jpg)
+Upper aluminum part adjust lateral tilt of nichrome wire,and lower  aluminum part adjusts longitudinal tilt.
+
+![heater arm](https://lh3.googleusercontent.com/od4aJsqJjafyJHRMUrXw3f8YI4KYKvUOCGy2VzwmjC1rM9HQOBRDC3C2IBA75irnR7GqzAAq0jw=w1807-h1754-no
+
+You can make diamond shape hole with square file.
+![how to make hole](https://lh3.googleusercontent.com/xXoDEr7NMV274zSOt5EsMl6gqZMqlBINMN9W6EFbqP-UfE8_VKfef1MAGwl9xZ2gn6tKT8lSm10=w2384-h1788-no)
 
 * heater hook
 This hook made with brass wire.It's useful.you can hook wire quickly. 
-![linersider](hardwareImg/heaterarm.jpg)
+![heater hook](https://lh3.googleusercontent.com/od4aJsqJjafyJHRMUrXw3f8YI4KYKvUOCGy2VzwmjC1rM9HQOBRDC3C2IBA75irnR7GqzAAq0jw=w1807-h1754-no)
 
 ##Cooling fan
 Cooling fan is important part.Any powerful cooling fan is OK.Acrylic consume much heat,but air consume very little heat.Because of this difference hot wire of air part 's temperature grows very high,and melt down.
@@ -35,6 +43,8 @@ YukkuriCut's Electric uses Arduino (32u4 CPU).I use arduino davinchi, arduino Le
 4. Stepping motor(5V) http://akizukidenshi.com/catalog/g/gP-07600/
 5. Heater driver FET  http://akizukidenshi.com/catalog/g/gI-08423/
 6. 5V power supply (I recommend to use ATX power supply unit ) 
+7. 12V power supply for small diameter nichrome wire (I recommend to use ATX power supply unit ) 
+8. 92mm PC FAN (2.1W or higher power) for cooling nichrome wire
 
 ##Example PCB board
 Here is PCB board design (Please open with KiCAD)
