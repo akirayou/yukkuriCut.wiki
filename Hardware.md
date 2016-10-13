@@ -1,7 +1,24 @@
+#parts
+1. Arduino https://strawberry-linux.com/catalog/items?code=25005
+2. MotorDriver(x2) https://www.switch-science.com/catalog/1742/
+3. CurrentSensor https://www.switch-science.com/catalog/240/
+4. Stepping motor(5V) http://akizukidenshi.com/catalog/g/gP-07600/
+5. Heater driver FET  http://akizukidenshi.com/catalog/g/gI-08423/
+6. 5V power supply (I recommend to use ATX power supply unit ) 
+7. 12V power supply for small diameter nichrome wire (I recommend to use ATX power supply unit ) 
+8. 92mm PC FAN (2.1W or higher power) for cooling nichrome wire
+9. 3D printed parts from here http://www.thingiverse.com/thing:1823774
+10. liner slider(x4) AP-1121C http://www.aiwametals.co.jp/syurui/mini.htm
+11. MDF 300x450 T12 (for ground floor),300x300 T5.5 (for 1st floor),300x350 T9 (for 2nd floor)
+12. Aluminum L angle 10x10 mm T1 (about 50mm length)
+13. Brass wire φ1 (for wire tensioner )
+14. Many M4 screw and few M3 screw
+15. Nichrome wire Φ0.1~0.4
+16. ATX power supply or 5V and 12V battery supply
+
 #Machine part
 yukkuri Cut have 2axis feeders(XY-table) , heater Cooling Fan.
 ![body](https://lh3.googleusercontent.com/NMwPP7gK9G-yU63h1-SKKCw3uyJk-VCY7qK1xs0Ibz0qLmNFv-IF4pxAEmMirCivX_mmc6gfy28=w2078-h1349-no)
-
 ##feeders
 X-feeder and Y-feeder is very same.just stacked.
 ![feeder](https://lh3.googleusercontent.com/rwDzq6CRsuDoDr9fC7nRFXpfl-J5nfhTYJ9uOUhTUyWnw2u8iajrB0flnOzB7sinGCNSGe-T634=w2320-h1323-no)
@@ -51,21 +68,17 @@ Cooling fan reduce this difference. I use 92mm PC-FAN (power 2.1W)
 
 #Electric circuit
 YukkuriCut's Electric uses Arduino (32u4 CPU).I use arduino davinchi, arduino Leonard have good compatibility.
-##parts
-1. Arduino https://strawberry-linux.com/catalog/items?code=25005
-2. MotorDriver(x2) https://www.switch-science.com/catalog/1742/
-3. CurrentSensor https://www.switch-science.com/catalog/240/
-4. Stepping motor(5V) http://akizukidenshi.com/catalog/g/gP-07600/
-5. Heater driver FET  http://akizukidenshi.com/catalog/g/gI-08423/
-6. 5V power supply (I recommend to use ATX power supply unit ) 
-7. 12V power supply for small diameter nichrome wire (I recommend to use ATX power supply unit ) 
-8. 92mm PC FAN (2.1W or higher power) for cooling nichrome wire
 
 ##Example PCB board
 Here is PCB board design (Please open with KiCAD)
 https://drive.google.com/open?id=0B2MvWvAFndBdQzBrRlY2OEZTV3c
 
 ![PCB example](https://lh3.googleusercontent.com/z8WfgMWSolZsshR6Ip7KUEc7W8cnVUpTgHDkLygOorvFNsoHKhiYDkcPR9Z8wCko7gkB89WrA217Ao8BXjGchMgM5YfUvAJRF6_3zJcX72_8k-ea2u69ZsFiozZA_LaQy62R24MAorTfd4FDLz8YcUJNdz7WJ05UbM0WXGx78jQK6eE7u3N2Pjqa3_Z1MWww_bc1WVlu02eONydiAGXRAxqqpe_M6t2qPuoQUA2LgoftQ8BUPHyv_G7TTuOMyw5HVzFKTuZTyBmZrDTLP6zmHXD_3z9vVRrgdGUd5ZQRzuG2zwj4QCH1sYtaRvkoy0pPsiCOuy0AM7QvlKf5rL8fLniM1avlO5pPYL1aSgraIYW6SFUlyXuoUNgIBIUGDS88RU3ulo5Ar5dtBEXGcjbhH0S_dl9WAR3jSN0GAc5e9b5p640r1U68u6dmlmp8zK-xeZv8pOY70Fps13DX9KWl_EsdU_alSv1tkMpdruPZwhq8HTJQKzxLWWDsFcQEU8q7zl47HT9b-FTDj09lanR6A737s0mtUdLHSAlJiMc4w5J-Tx4UzFAfFOTQAKHz5c_woGfDSSuZMNsrpEGyqKpy4NlDyMUIjFPuE0wqU7OQE-gHanpACQ=w2482-h1862-no)
+
+ATTENTION:
+I use 5V for heater in this example design.But if you want to use Φ0.1mm nichrome wire.12V is need.
+Just Connect 12V for heater instead of 5V.
+
 
 ##If you don't want to use PCB, connect parts to arduino yourself.
 PIN numbers for arduino are written in config.h.Please see the file.
