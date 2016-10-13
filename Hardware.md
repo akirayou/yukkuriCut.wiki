@@ -1,10 +1,10 @@
 #Machine part
 yukkuri Cut have 2axis feeders(XY-table) , heater Cooling Fan.
-![body](hardwareImg/body.jpg)
+![body](https://lh3.googleusercontent.com/NMwPP7gK9G-yU63h1-SKKCw3uyJk-VCY7qK1xs0Ibz0qLmNFv-IF4pxAEmMirCivX_mmc6gfy28=w2078-h1349-no)
 
 ##feeders
 X-feeder and Y-feeder is very same.just stacked.
-![feeder](hardwareImg/feeder.jpg)
+![feeder](https://lh3.googleusercontent.com/rwDzq6CRsuDoDr9fC7nRFXpfl-J5nfhTYJ9uOUhTUyWnw2u8iajrB0flnOzB7sinGCNSGe-T634=w2320-h1323-no)
 stepping motor , M5 long screw and liner slider is main parts.
 * Stepping motor
 ![motor](hardwareImg/motor.jpg)
